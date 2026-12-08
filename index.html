@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jurnal Referensi UAS · Statistika dan Probabilitas</title>
+  <meta name="description" content="Daftar jurnal referensi untuk UAS jurnal Statistika dan Probabilitas Ganjil 2026/2027: survei, scraping, ANOVA, regresi, Chi-Square, nonparametrik.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <button class="icon-btn menu-btn" id="menuBtn" aria-label="Buka daftar isi" aria-expanded="false">☰</button>
+  <a class="brand" href="#intro"><span class="brand-badge">UAS</span> Jurnal Referensi</a>
+  <div class="topbar-right">
+    <button class="icon-btn" id="themeBtn" aria-label="Ganti mode gelap/terang">◐</button>
+  </div>
+  <div class="read-progress"><span id="readBar"></span></div>
+</header>
+
+<nav class="sidebar" id="sidebar" aria-label="Daftar isi">
+  <p class="side-label">Daftar isi</p>
+  <ol class="toc" id="toc">
+    <li><a href="#intro">Tentang halaman ini</a></li>
+    <li><a href="#cara">Cara menggunakan</a></li>
+    <li><a href="#utama">Dua contoh utama</a></li>
+    <li><a href="#semua">Semua referensi</a></li>
+    <li><a href="#kritis">Perlu dikritisi</a></li>
+    <li><a href="#pustaka">Daftar pustaka APA</a></li>
+  </ol>
+</nav>
+<div class="scrim" id="scrim"></div>
+
+<main class="content">
+
+  <section class="hero" id="intro">
+    <div class="hero-text">
+      <p class="eyebrow">Statistika dan Probabilitas · UAS Ganjil 2026/2027</p>
+      <h1>Jurnal Referensi</h1>
+      <p class="hero-sub">10 jurnal yang bisa dijadikan contoh dan rujukan untuk tugas akhir pembuatan jurnal.</p>
+      <p class="hero-flow">Data sendiri <span>→</span> Uji asumsi <span>→</span> Uji hipotesis <span>→</span> Interpretasi</p>
+    </div>
+    <div class="hero-stats" id="heroStats" aria-label="Ringkasan jumlah jurnal per metode"></div>
+  </section>
+
+  <section class="card" id="cara">
+    <h2>Cara menggunakan</h2>
+    <p class="lead">Semua jurnal di sini memakai data yang dikumpulkan sendiri (survei atau scraping) dan metode dari Modul 10–14. Semuanya bisa diunduh gratis.</p>
+    <ol class="steps">
+      <li>Pilih jurnal yang metodenya sama dengan rencana analisis kelompok Anda.</li>
+      <li>Pelajari alurnya: rumusan masalah, pengambilan data, uji asumsi, uji hipotesis, lalu interpretasi.</li>
+      <li>Kutip jurnal yang topiknya dekat di bagian <b>Literature Review</b> dan <b>Discussion</b>, terutama untuk membandingkan hasil.</li>
+      <li>Daftar ini hanya titik awal. Ketentuan UAS meminta <b>minimal 5 referensi ilmiah</b> bergaya APA, jadi tambahkan rujukan lain sesuai topik Anda.</li>
+      <li>Jangan menyalin kalimat atau data dari jurnal ini. Gunakan sebagai contoh struktur dan cara melapor.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="utama">
+    <h2>Dua contoh utama</h2>
+    <p class="lead">Dua jurnal ini paling dekat dengan rubrik penilaian UAS: satu untuk kelompok scraping, satu untuk kelompok survei.</p>
+    <div class="featured" id="featured"></div>
+  </section>
+
+  <section class="card" id="semua">
+    <h2>Semua referensi</h2>
+    <p class="lead">Saring berdasarkan metode atau sumber data. Tombol <b>Salin APA</b> menyalin sitasi ke clipboard.</p>
+    <div class="filters">
+      <div class="chip-row" id="methodChips" role="group" aria-label="Saring metode"></div>
+      <div class="chip-row" id="dataChips" role="group" aria-label="Saring sumber data"></div>
+      <input type="search" id="search" class="search" placeholder="Cari judul, topik, atau penulis…" aria-label="Cari jurnal">
+    </div>
+    <p class="muted small" id="countLine"></p>
+    <div class="grid" id="list"></div>
+  </section>
+
+  <section class="card" id="kritis">
+    <h2>Perlu dikritisi, bukan ditiru mentah-mentah</h2>
+    <p class="lead">Jurnal berikut tetap berguna, tetapi ada bagian yang tidak sesuai ketentuan UAS. Cocok dijadikan bahan diskusi atau pembanding di bagian Discussion.</p>
+    <div class="crit-list" id="critList"></div>
+  </section>
+
+  <section class="card" id="pustaka">
+    <div class="sec-head">
+      <h2>Daftar pustaka (APA 7)</h2>
+      <button class="btn primary" id="copyAll">Salin semua</button>
+    </div>
+    <p class="lead">Urut abjad. Periksa ulang dengan PDF aslinya sebelum dimasukkan ke jurnal Anda.</p>
+    <ol class="refs" id="refs"></ol>
+    <p class="callout small">Jurnal Provitae, JRIIN, Eksbar, Procuratio, dan Scientific Student Journal tidak mencantumkan DOI di halaman yang diperiksa, jadi sitasinya memakai URL. Nomor volume Jurnal Eksbar tidak konsisten di PDF (header tertulis Vol. 1 No. 2, footer Vol. 2 No. 1).</p>
+  </section>
+
+  <footer class="footer muted small">
+    Disusun untuk mata kuliah Statistika dan Probabilitas, Teknologi Informasi, Universitas Internasional Batam. Isi setiap jurnal dicek pada 8 Desember 2026.
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
